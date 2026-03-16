@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasva Kitchen - Authentic South Indian Flavors</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Tasva Kitchen</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#delivery" class="nav-link">Delivery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Tasva Kitchen</h1>
+            <p class="hero-subtitle">Authentic South Indian Flavors</p>
+            <p class="hero-description">Experience the rich heritage of South Indian cuisine in our vintage ambience</p>
+            <a href="#menu" class="cta-button">View Menu</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Tasva Kitchen</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Welcome to <strong>Tasva Kitchen</strong>, where tradition meets excellence. Our fine dining restaurant specializes in pure South Indian dishes prepared with authentic recipes passed down through generations.</p>
+                    <p>Immerse yourself in our beautiful vintage-style ambience that transports you to the heart of South India. From aromatic filter coffee to crispy dosas, every dish is crafted with love and tradition.</p>
+                    <p>We proudly offer online delivery for your convenience.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1579586140626-7173086fc3bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Vintage Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-button active" data-tab="breakfast">Breakfast</button>
+                <button class="tab-button" data-tab="lunch">Lunch</button>
+                <button class="tab-button" data-tab="beverages">Beverages</button>
+            </div>
+            <div class="menu-content">
+                <div class="tab-content active" id="breakfast">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Idli">
+                            <h3>Idli</h3>
+                            <p>₹60</p>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1617096700792-f00a0f7c8d6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dosa">
+                            <h3>Dosa</h3>
+                            <p>₹80</p>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1579586140626-7173086fc3bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Masala Dosa">
+                            <h3>Masala Dosa</h3>
+                            <p>₹100</p>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3adc652c2bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Vada">
+                            <h3>Medu Vada</h3>
+                            <p>₹50</p>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1585471989367-78286d7ab6e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Pongal">
+                            <h3>Pongal</h3>
+                            <p>₹90</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="lunch">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1598177656879-0a4a9a2a5818?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Biryani">
+                            <h3>South Indian Biryani</h3>
+                            <p>₹220</p>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1585471989367-78286d7ab6e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Meals">
+                            <h3>South Indian Meals</h3>
+                            <p>₹180</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="beverages">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1572493996171-38d23a90a7e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Filter Coffee">
+                            <h3>Filter Coffee</h3>
+                            <p>₹40</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="South Indian Food">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1579586140626-7173086fc3bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1617096700792-f00a0f7c8d6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dosa">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3adc652c2bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vada">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1572493996171-38d23a90a7e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Filter Coffee">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1598177656879-0a4a9a2a5818?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Biryani">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Delivery Section -->
+    <section id="delivery" class="delivery">
+        <div class="container">
+            <div class="delivery-content">
+                <h2>Order Online</h2>
+                <p>Enjoy Tasva Kitchen's authentic South Indian flavors delivered to your doorstep.</p>
+                <a href="#" class="cta-button delivery-btn">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Heritage Street, Chennai, Tamil Nadu 600001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@tasvakitchen.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Mon-Sun: 7AM - 11PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tasva Kitchen</h3>
+                    <p>Authentic South Indian Flavors in Vintage Ambience</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tasva Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
